@@ -4,7 +4,7 @@ This project explores how **Model Predictive Control (MPC)** can provide **high-
 
 Developed as the final project for **UC Berkeley MECENG 231A – Model Predictive Control**.
 
-[Landing and diversion simulation](https://elijahchan.dev/#aircraft)
+[Landing and diversion simulation](https://elijahchan.dev/projects/aircraft)
 
 📄 **Project Report (PDF):** describes the two-layer guidance stack (long-horizon geometric planner + short-horizon MPC) and simulation results.  
 [Read the report](docs/mpc_231a_final_report.pdf)
